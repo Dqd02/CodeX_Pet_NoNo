@@ -1,0 +1,238 @@
+{
+  "pet_id": "codenono",
+  "display_name": "CodeNoNo",
+  "description": "A compact floating AI coding companion robot with a white rounded body, black glossy screen face, cyan glowing eyes, rabbit-ear energy antennae, small blue light wings, and calm protective coding-pet behavior.",
+  "created_at": "2026-06-06T07:40:18.794310+00:00",
+  "atlas": {
+    "columns": 8,
+    "rows": 9,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 1872
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "row": 0,
+      "frames": 6,
+      "purpose": "calm resting, breathing, and blinking loop"
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "frames": 8,
+      "purpose": "rightward drag movement loop"
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "frames": 8,
+      "purpose": "leftward drag movement loop"
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "frames": 4,
+      "purpose": "greeting or attention gesture"
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "frames": 5,
+      "purpose": "hover or playful jump"
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "frames": 8,
+      "purpose": "blocked, failed, or cancelled reaction"
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "frames": 6,
+      "purpose": "waiting for approval, help, or user input"
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "frames": 6,
+      "purpose": "active task work or processing"
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "frames": 6,
+      "purpose": "ready or completed output review"
+    }
+  ],
+  "layout_guides": [
+    {
+      "state": "idle",
+      "path": "references\\layout-guides\\idle.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-right",
+      "path": "references\\layout-guides\\running-right.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-left",
+      "path": "references\\layout-guides\\running-left.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waving",
+      "path": "references\\layout-guides\\waving.png",
+      "width": 768,
+      "height": 208,
+      "frames": 4,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "jumping",
+      "path": "references\\layout-guides\\jumping.png",
+      "width": 960,
+      "height": 208,
+      "frames": 5,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "failed",
+      "path": "references\\layout-guides\\failed.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waiting",
+      "path": "references\\layout-guides\\waiting.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running",
+      "path": "references\\layout-guides\\running.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "review",
+      "path": "references\\layout-guides\\review.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    }
+  ],
+  "references": [
+    {
+      "path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-01.png",
+      "width": 211,
+      "height": 236,
+      "mode": "RGB",
+      "format": "PNG",
+      "source_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\4.png",
+      "copied_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-01.png"
+    },
+    {
+      "path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-02.webp",
+      "width": 536,
+      "height": 440,
+      "mode": "RGB",
+      "format": "WEBP",
+      "source_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\nono\u6982\u8ff0\u56fe.webp",
+      "copied_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-02.webp"
+    },
+    {
+      "path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-03.jfif",
+      "width": 1284,
+      "height": 856,
+      "mode": "RGB",
+      "format": "JPEG",
+      "source_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\1.jfif",
+      "copied_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-03.jfif"
+    },
+    {
+      "path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-04.webp",
+      "width": 259,
+      "height": 336,
+      "mode": "RGBA",
+      "format": "WEBP",
+      "source_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\2.webp",
+      "copied_path": "C:\\Users\\\u6234\u5176\u4e1c\\Desktop\\code_Pet\\run-codenono\\references\\reference-04.webp"
+    }
+  ],
+  "chroma_key": {
+    "hex": "#FF00FF",
+    "rgb": [
+      255,
+      0,
+      255
+    ],
+    "name": "magenta",
+    "selection": "auto",
+    "score": 212.32
+  },
+  "pet_notes": "Original soft futuristic Codex desktop pet named CodeNoNo: small floating assistant robot, white rounded capsule body, black glossy screen face, two cyan symbolic eyes, blue-white rabbit-ear energy antennae, tiny side thrusters or light wings, subtle circuit lines, transparent energy core, affectionate protective calm coding companion. Avoid copying any franchise-specific details; keep it original, minimal, readable, and pet-safe.",
+  "style_preset": "auto",
+  "style_notes": "Preserve the provided reference identity as a clean compact non-pixel sprite-like mascot with flat chroma background, no text, no scenery, no loose effects.",
+  "style_contract": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `auto`: Infer the most appropriate pet-safe style from the user request and reference images, then keep that exact style consistent across every row. User style notes: Preserve the provided reference identity as a clean compact non-pixel sprite-like mascot with flat chroma background, no text, no scenery, no loose effects..",
+  "brand_name": "",
+  "brand_brief": "",
+  "brand_sources": [],
+  "pet_safe_style": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction.",
+  "primary_generation_skill": "$imagegen"
+}
